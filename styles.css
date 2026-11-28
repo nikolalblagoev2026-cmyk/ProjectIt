@@ -1,0 +1,210 @@
+.topBar {
+    background-color: black;
+    width: 1800px;
+}
+.menu {
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+    width: 100px;
+    height: 100px;
+    background-color: black;
+}
+
+.menuImg {
+    width: 70px;
+    height: 70px;
+}
+
+
+.homePage {
+    margin-left: 10px;
+    background-color: black;
+    width: 140px;
+    height: 63px;
+}
+
+.searchBar {
+    width: 800px;
+    height: 30px;
+}
+
+.pro {
+    background-color: black;
+}
+
+.line1 {
+    margin-left: 15px;
+    height: 60px;
+}
+
+.watchList {
+    background-color: black;
+    margin-left: 15px;
+}
+
+.signIn {
+    background-color: black;
+    margin-left: 15px;
+}
+
+.language {
+    background-color: black;
+    margin-left: 15px;
+}
+
+.back {
+    background-color: black;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.filmIntro {
+    background-color: darkslategray;
+    width: 1800px;
+    height: 340px;
+}
+
+.castCrew {
+    background-color: black;
+    margin-left: 700px;
+}
+
+.userReviews {
+    background-color: black;
+    margin-left: 15px;
+}
+
+.rushHour {
+    background-color: black;
+    display: block;
+    margin-top: 35px;
+    margin-left: 30px;
+    width: 48px;
+    height: 48px;
+}
+
+.title {
+    color: gray;
+    display: block; 
+    align-items: center;
+    margin-left: 190px;
+    background-color: darkslategray;
+}
+
+.plot {
+    color: white;
+    font-size: 42px;
+    margin-left: 190px;
+}
+
+.edit {
+    background-color: black;
+    margin-top: 50px;
+    margin-left: 1675px;
+}
+
+.summaries {
+    color: black;
+    margin-left: 40px;
+}
+
+.Summaries {
+    border: 1px solid;
+    border-color: gray;
+    border-radius: 5px;
+}
+
+.P {
+    font-size: 28px;
+    margin-left: 40px;
+}
+
+.lineBetweenParagraphs {
+    padding-bottom: 10px;
+    padding-left: 19px;
+}
+
+.linkInP {
+    color: black;
+    margin-left: 40px;
+    font-size: 28px;
+}
+
+.synopsis {
+    color: black;
+    margin-left: 40px;
+    margin-top: 70px;
+}
+
+.contributing {
+    color: gray;
+    font-size: 27px;
+    margin-left: 40px;
+}
+
+.lineBetweenParagraphs2 {
+    margin-top: 25px;
+}
+
+.learnMore {
+    margin-left: 40px;
+}
+
+.editPage {
+    background-color: black;
+    width: 615px;
+    height: 70px;
+    margin-left: 40px;
+}
+
+.moreInfo {
+    margin-top: 80px;
+    margin-left: 40px;
+}
+
+.more {
+    color: blue;
+    font-size: 27px;
+    margin-left: 40px;
+}
+
+.endOfPage {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    padding-top: 40px;
+    padding-right: 50px;
+    padding-left: 50px;
+    gap: 24px;
+}
+
+.recentlyViewedHeader {
+  display: flex;
+  justify-content: space-between;
+}
+
+.recentlyViewed {
+  color: white;
+  margin: 0;
+}
+
+.clearAll {
+  color: blue;
+  font-size: 28px;
+}
+
+.rushHourBig {
+    background-color: black;
+    width: 310px;
+}
+
+.rushHourBigImg {
+    border-radius: 24px;
+}
+
+.signInForMore {
+    background-color: black;
+    width: 345px;
+    margin-left: 700px;
+}
