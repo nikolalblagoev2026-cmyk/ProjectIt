@@ -193,18 +193,18 @@
 }
 
 .recentlyViewedHeader {
-  display: flex;
-  justify-content: space-between;
+    display: flex;
+    justify-content: space-between;
 }
 
 .recentlyViewed {
-  color: white;
-  margin: 0;
+    color: white;
+    margin: 0;
 }
 
 .clearAll {
-  color: blue;
-  font-size: 28px;
+    color: blue;
+    font-size: 28px;
 }
 
 .rushHourBig {
@@ -248,4 +248,26 @@
     background-color: black;
     margin-left: 45px;
     border: 0px solid;
+}
+
+.youtube {
+    width: 60px;
+}
+
+.facebook {
+    width: 40px;
+}
+
+.gethTheApp {
+    display: flex;
+    flex-direction: column;
+    border: 1.5px solid;
+    border-color: gray;
+    border-radius: 13px;
+    width: 600px;
+    margin: 0;
+}
+
+.getTheMobileApp {
+    color: white;
 }
