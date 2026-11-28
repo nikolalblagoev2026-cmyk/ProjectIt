@@ -2,6 +2,7 @@
     background-color: black;
     width: 1800px;
 }
+
 .menu {
     margin-top: 10px;
     margin-left: 10px;
@@ -9,6 +10,7 @@
     width: 100px;
     height: 100px;
     background-color: black;
+    border: 0px solid;
 }
 
 .menuImg {
@@ -20,6 +22,7 @@
 .homePage {
     margin-left: 10px;
     background-color: black;
+    border: 0px solid;
     width: 140px;
     height: 63px;
 }
@@ -31,6 +34,7 @@
 
 .pro {
     background-color: black;
+    border: 0px solid;
 }
 
 .line1 {
@@ -41,20 +45,24 @@
 .watchList {
     background-color: black;
     margin-left: 15px;
+    border: 0px solid;
 }
 
 .signIn {
     background-color: black;
     margin-left: 15px;
+    border: 0px solid;
 }
 
 .language {
     background-color: black;
     margin-left: 15px;
+    border: 0px solid;
 }
 
 .back {
-    background-color: black;
+    background-color: darkslategray;
+    border: 0px solid;
     margin-top: 30px;
     margin-left: 30px;
 }
@@ -66,22 +74,25 @@
 }
 
 .castCrew {
-    background-color: black;
+    background-color: darkslategray;
+    border: 0px solid;
     margin-left: 700px;
 }
 
 .userReviews {
-    background-color: black;
+    background-color: darkslategray;
+    border: 0px solid;
     margin-left: 15px;
 }
 
 .rushHour {
-    background-color: black;
+    background-color: darkslategray;
     display: block;
     margin-top: 35px;
     margin-left: 30px;
     width: 48px;
     height: 48px;
+    border: 0px solid;
 }
 
 .title {
@@ -99,9 +110,10 @@
 }
 
 .edit {
-    background-color: black;
+    background-color: white;
     margin-top: 50px;
     margin-left: 1675px;
+    border: 0px solid;
 }
 
 .summaries {
@@ -152,10 +164,11 @@
 }
 
 .editPage {
-    background-color: black;
+    background-color: white;
     width: 615px;
     height: 70px;
     margin-left: 40px;
+    border: 0px solid;
 }
 
 .moreInfo {
@@ -197,6 +210,7 @@
 .rushHourBig {
     background-color: black;
     width: 310px;
+    border: 0px solid;
 }
 
 .rushHourBigImg {
@@ -207,4 +221,31 @@
     background-color: black;
     width: 345px;
     margin-left: 700px;
+    align-items: center;
+    border: 0px solid;
+}
+
+.followImdbOnSocial {
+    border: 1.5px solid;
+    border-color: gray;
+    border-radius: 13px;
+    width: 600px;
+    margin-left: 300px;
+}
+
+.social {
+    padding-left: 150px;
+    color: white;
+}
+
+.tikTok {
+    margin-left: 65px;
+    background-color: black;
+    border: 0px solid;
+}
+
+.instagram {
+    background-color: black;
+    margin-left: 45px;
+    border: 0px solid;
 }
