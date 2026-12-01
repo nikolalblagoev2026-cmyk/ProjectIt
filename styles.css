@@ -284,3 +284,21 @@
     background-color: black;
     padding-left: 90px;
 }
+
+.additionalLinksRowOne {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.help {
+    background-color: black;
+    border: 0px solid;
+    margin-left: 430px;
+}
+
+.siteIndex {
+    background-color: black;
+    border: 0px solid;
+}
+
