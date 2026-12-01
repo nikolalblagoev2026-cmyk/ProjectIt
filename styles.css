@@ -225,49 +225,62 @@
     border: 0px solid;
 }
 
+.lastDivs {
+    display: flex;
+    gap: 20px;
+}
+
 .followImdbOnSocial {
-    border: 1.5px solid;
-    border-color: gray;
-    border-radius: 13px;
-    width: 600px;
-    margin-left: 300px;
+    border: 1.5px solid gray;
+    border-radius: 7px;
+    color: white;
+    margin-left: 380px;
+}
+
+.getTheAppDiv {
+    border: 1.5px solid gray;
+    border-radius: 7px;
+    color: white;
+    display: flex;
 }
 
 .social {
-    padding-left: 150px;
-    color: white;
+    text-align: center;
 }
 
 .tikTok {
-    margin-left: 65px;
     background-color: black;
     border: 0px solid;
+    margin-left: 30px;
 }
 
 .instagram {
     background-color: black;
-    margin-left: 45px;
     border: 0px solid;
+    margin-left: 30px;
+    margin-bottom: 25px;
 }
 
 .youtube {
-    width: 60px;
+    width: 55px;
 }
 
 .facebook {
     width: 40px;
-}
-
-.gethTheApp {
-    display: flex;
-    flex-direction: column;
-    border: 1.5px solid;
-    border-color: gray;
-    border-radius: 13px;
-    width: 600px;
-    margin: 0;
+    margin-right: 50px;
 }
 
 .getTheMobileApp {
-    color: white;
+    margin-left: 25px;
+}
+
+
+.barcode {
+    margin: 0;
+}
+
+.barcodeBtn {
+    border: 0px solid;
+    background-color: black;
+    padding-left: 90px;
 }
