@@ -302,3 +302,41 @@
     border: 0px solid;
 }
 
+.additionalLinksRowTwo {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.pressRoom {
+    background-color: black;
+    border: 0px solid;
+    padding-bottom: 10px;
+}
+
+.pressRoomImg {
+    width: 140px;
+    height: 30px;
+    margin-left: 300px;
+}
+
+.advertising {
+    background-color: black;
+    border: 0px solid;
+}
+
+.advertisingImg {
+    width: 140px;
+    height: 30px;
+}
+
+.AdsPrivacyChoicesImg {
+    width: 250px;
+    height: 30px;
+}
+
+.ending {
+    width: 300px;
+    height: 200px;
+    margin-left: 700px;
+}
