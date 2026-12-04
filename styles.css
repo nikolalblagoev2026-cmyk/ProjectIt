@@ -342,7 +342,8 @@
 }
 
 .moreToExplore {
-    margin: 0;
+    margin-top: 73px;
+    margin-left: 50px;
     width: 400px;
 }
 
@@ -351,3 +352,4 @@
     flex-direction: row;
     width: 3000px;
 }
+
